@@ -1,0 +1,2 @@
+Welcome to the world of bioinformatics!
+Following these scripts, we will calculate the genetic differentiation between two populations of _Daphnia magna_. One of these populations is known to have an adaptive response to fish predation, while the other one does not. Let's dive right in!
