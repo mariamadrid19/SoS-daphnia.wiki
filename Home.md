@@ -2,4 +2,6 @@ Welcome to Day 4 of the Summer of Science EVOLUTION course. Glad you could join 
 
 This is our structure for the day:
 1. Introduction
-2. 
+2. Setup Instructions](https://github.com/mariamadrid19/SoS-daphnia/wiki/2.-Setup-Instructions)
+[3. Data formats](https://github.com/mariamadrid19/SoS-daphnia/wiki/3.-Data-formats)
+[4. Popgen in action](https://github.com/mariamadrid19/SoS-daphnia/wiki/4.-Popgen-in-action)
