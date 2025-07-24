@@ -5,4 +5,4 @@ This is our structure for the day:
 2. [Setup Instructions](https://github.com/mariamadrid19/SoS-daphnia/wiki/2.-Setup-Instructions)
 3. [Data formats](https://github.com/mariamadrid19/SoS-daphnia/wiki/3.-Data-formats)
 4. [Popgen in action](https://github.com/mariamadrid19/SoS-daphnia/wiki/4.-Popgen-in-action)
-5. [Want to keep going?] (https://github.com/mariamadrid19/SoS-daphnia/wiki/5.-Want-to-keep-going%3F)
+5. [Want to keep going?](https://github.com/mariamadrid19/SoS-daphnia/wiki/5.-Want-to-keep-going%3F)
