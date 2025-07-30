@@ -6,4 +6,4 @@ This is our structure for the day:
 3. [Data formats](https://github.com/mariamadrid19/SoS-daphnia/wiki/3.-Data-formats)
 4. [Popgen in action](https://github.com/mariamadrid19/SoS-daphnia/wiki/4.-Popgen-in-action)
 5. [What does this all mean?](https://github.com/mariamadrid19/SoS-daphnia/wiki/5.-What-does-this-all-mean%3F)
-6. [Want to keep going?](https://github.com/mariamadrid19/SoS-daphnia/wiki/5.-Want-to-keep-going%3F)
+6. [Want to keep going?](https://github.com/mariamadrid19/SoS-daphnia/wiki/6.-Want-to-keep-going%3F)
